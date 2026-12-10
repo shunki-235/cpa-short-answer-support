@@ -6,7 +6,7 @@ heading: サービス利用条件
 eyebrow: 公認会計士 短答トレーナー
 ---
 
-最終更新日: 2026-12-07
+最終更新日: 2026-12-10
 
 このページは、公認会計士 短答トレーナー固有の機能と購入条件を説明します。アプリの利用許諾にはAppleの[標準使用許諾契約](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)が適用されます。このページは独自EULAではありません。
 
